@@ -1,0 +1,46 @@
+/* OB Broncos — Plays tab */
+.pl-actions{display:flex;gap:8px;margin:0 0 14px}
+.pl-actions.wrap{flex-wrap:wrap}
+.pl-actions .btn{min-height:44px}
+.pl-danger{color:#a42626!important}
+.pl-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pl-card{background:#fff;border:1px solid #e3eaf4;border-radius:14px;padding:10px;text-align:left;display:flex;flex-direction:column;gap:6px;color:#10203e}
+.pl-card-top{display:flex;align-items:center;gap:8px;min-width:0}
+.pl-num{font-weight:850;font-size:18px;color:#1746a2;min-width:18px}
+.pl-card-name{font-weight:800;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-card-meta{font-size:12px;color:#68788f}
+.pl-draft{color:#b75a08}
+.pl-tag{font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 6px;flex:none}
+.pl-tag-pass{background:#e6effc;color:#164796}.pl-tag-run{background:#e5f4ea;color:#1b6b38}.pl-tag-trick{background:#fbe8ef;color:#9b1f4f}
+.pl-field{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #cfd9e8;background:#EEF5EC}
+.pl-mini{border-radius:8px}
+.pl-fieldwrap{touch-action:none;margin:8px 0 4px}
+#pl-edit-field{touch-action:none;user-select:none;-webkit-user-select:none}
+.pl-dot{display:inline-block;width:13px;height:13px;border-radius:50%;border:1.5px solid #1B1F23;vertical-align:-2px;margin-right:6px;flex:none}
+.pl-dot-Q{background:#fff}.pl-dot-C{background:#212529;border-radius:3px}.pl-dot-O{background:#E8590C}.pl-dot-Y{background:#F2B705}.pl-dot-B{background:#1864AB}
+.pl-focus{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:12px 0 8px}
+.pl-focus button,.pl-chips button{background:#eff3fa;color:#3c5170;border:0;padding:0 12px;min-height:40px;border-radius:20px;font-size:13px;font-weight:700;display:inline-flex;align-items:center}
+.pl-focus button.active,.pl-chips button.active{background:#1746a2;color:#fff}
+.pl-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.pl-assigns{display:grid;gap:6px}
+.pl-assign{display:flex;gap:4px;align-items:flex-start;font-size:14px;line-height:1.4;padding:6px 8px;border-radius:10px}
+.pl-assign.on{background:#fff3e9;font-size:16px}
+.pl-assign.dim{opacity:.45}
+.pl-key{margin:12px 0 0;color:#1b6b38;font-weight:700;font-size:14px}
+.pl-form{display:flex;gap:10px}.pl-form .field{flex:1;min-width:0}.pl-form .pl-small{flex:0 0 76px}
+.pl-check{display:flex;gap:8px;align-items:center;font-size:14px;color:#10203e;margin:4px 0 14px}
+.pl-check input{width:20px;height:20px}
+.pl-picklist{display:grid;gap:4px;margin-top:6px}
+.pl-pick{display:flex;gap:10px;align-items:center;font-size:15px;color:#10203e;font-weight:600;padding:8px 4px;border-bottom:1px solid #eef2f8;margin:0}
+.pl-pick input{width:20px;height:20px}
+#pl-printsheet{display:none}
+@media print{
+  @page{size:letter;margin:0.4in}
+  html,body.pl-printing{background:#fff!important}
+  body.pl-printing>*:not(#pl-printsheet){display:none!important}
+  body.pl-printing #pl-printsheet{display:flex;flex-direction:column;gap:0.08in;align-items:center}
+  .plp-card{width:4.25in;height:2.3in;box-sizing:border-box;border:1px dashed #868E96;padding:0.06in 0.1in;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:0.04in 0.12in;break-inside:avoid;page-break-inside:avoid;font-family:Inter,system-ui,sans-serif;color:#000}
+  .plp-cell{display:flex;flex-direction:column;min-width:0;min-height:0}
+  .plp-h{font-size:9.5pt;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:1px}
+  .plp-cell svg{flex:1;min-height:0;width:100%;border:1px solid #000;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
